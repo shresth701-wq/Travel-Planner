@@ -1,0 +1,35 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: violet;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.new {
+  background-color: black;
+  padding: 10px;
+  color: blue;
+}
+
+.plan-section {
+  padding: 30px;
+}
+
+button {
+  padding: 10px;
+  margin-top: 10px;
+}
+
+footer {
+  background: blue;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  margin-top: 20px;
+}

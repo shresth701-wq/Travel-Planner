@@ -1,0 +1,74 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-image: url("image 5.jpg");
+    color: white;
+}
+
+header {
+    background: purple;
+    padding: 20px;
+    text-align: center;
+}
+
+.new {
+    padding: 15px;
+    color: skyblue;
+}
+
+.destination {
+    padding: 10px;
+    background: violet;
+    color: beige;
+}
+
+.plan-section {
+    padding: 20px;
+}
+
+#tripForm input,
+#tripForm button {
+    padding: 10px;
+    margin: 5px;
+}
+
+.cards {
+    padding: 20px;
+}
+
+.card-container {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 220px;
+    background: black;
+    border-radius: 10px;
+    cursor: pointer;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+footer {
+    background: purple;
+    padding: 10px;
+    text-align: center;
+}
